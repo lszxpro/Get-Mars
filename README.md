@@ -2,9 +2,9 @@
 
 Cliente desktop e CLI BYOK (*Bring Your Own Key*) em Rust + Slint para programar com agentes de IA no Windows e no Linux — feito como alternativa independente ao Claude Code, Codex e Antigravity (AGY).
 
-> Projeto idealizado por David Luan em 30 de outubro de 2026. O Mars usa o núcleo do OpenCode 1.19.6 por baixo, mas é um cliente independente, sem afiliação com a Anomalyco e sem ser mantido pelo proprietário ou equipe do OpenCode.
+> O Mars usa o núcleo do OpenCode 1.19.6 por baixo, mas é um cliente independente, sem afiliação com a Anomalyco e sem ser mantido pelo proprietário ou equipe do OpenCode.
 
-> Este repositório publica apenas as **versões compiladas e instaladores** do Mars (sem código-fonte e sem nenhuma API key embutida).
+> Este repositório publica apenas as **versões compiladas e instaladores** do Mars (sem código-fonte).
 
 ![Mars — Área de trabalho](assets/mars.png)
 
