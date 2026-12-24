@@ -1,5 +1,7 @@
 # Mars
 
+> **Português:** `README.md` · **English:** [README.en.md](README.en.md) · **Site:** [lszxpro.github.io/Get-Mars](https://lszxpro.github.io/Get-Mars/)
+
 Cliente desktop e CLI BYOK (*Bring Your Own Key*) em Rust + Slint para programar com agentes de IA no Windows e no Linux — feito como alternativa independente ao Claude Code, Codex e Antigravity (AGY).
 
 > O Mars usa o núcleo do OpenCode 1.19.6 por baixo, mas é um cliente independente, sem afiliação com a Anomalyco e sem ser mantido pelo proprietário ou equipe do OpenCode.
@@ -58,7 +60,9 @@ Todas as versões ficam disponíveis em [Releases](https://github.com/lszxpro/Ge
 - Sessões isoladas em `%LOCALAPPDATA%\Mars\opencode-v1.db` (Windows) ou `~/.local/share/Mars/opencode-v1.db` (Linux).
 - Suas chaves ficam apenas na sua máquina (`~/.config/opencode/`).
 
-## Licenças de terceiros
+## Licença e componentes de terceiros
+
+- **Mars:** licença proprietária gratuita para binários (uso pessoal, educacional e comercial interno; empresas devem notificar o Mars). Veja [LICENSE](LICENSE).
 
 - **Núcleo de execução e TUI:** [OpenCode 1.19.6](https://github.com/anomalyco/opencode/tree/v1.19.6) — licença MIT ([OpenCode-LICENSE.txt](licenses/OpenCode-LICENSE.txt)).
 - **Ícones de modelos:** [Lobe Icons](https://github.com/lobehub/lobe-icons) — licença MIT ([Lobe-Icons-LICENSE.txt](licenses/Lobe-Icons-LICENSE.txt)).
