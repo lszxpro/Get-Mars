@@ -60,5 +60,5 @@ Todas as versões ficam disponíveis em [Releases](https://github.com/lszxpro/Ge
 
 ## Licenças de terceiros
 
-- **Núcleo de execução e TUI:** [OpenCode 1.19.6](https://github.com/anomalyco/opencode/tree/v1.19.6) — licença MIT ([OpenCode-LICENSE.txt](OpenCode-LICENSE.txt)).
-- **Ícones de modelos:** [Lobe Icons](https://github.com/lobehub/lobe-icons) — licença MIT ([Lobe-Icons-LICENSE.txt](Lobe-Icons-LICENSE.txt)).
+- **Núcleo de execução e TUI:** [OpenCode 1.19.6](https://github.com/anomalyco/opencode/tree/v1.19.6) — licença MIT ([OpenCode-LICENSE.txt](licenses/OpenCode-LICENSE.txt)).
+- **Ícones de modelos:** [Lobe Icons](https://github.com/lobehub/lobe-icons) — licença MIT ([Lobe-Icons-LICENSE.txt](licenses/Lobe-Icons-LICENSE.txt)).
