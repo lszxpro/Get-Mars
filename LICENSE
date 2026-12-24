@@ -1,0 +1,36 @@
+MARS SOFTWARE END-USER LICENSE AGREEMENT (EULA)
+Copyright (c) 2026 Mars. All rights reserved.
+
+By downloading, installing, or using the official Mars binaries ("Software"), you ("User") agree to the terms of this License. If you do not agree, do not install or use the Software.
+
+1. FREE BINARY USE LICENSE
+Mars grants the User a worldwide, royalty-free, non-exclusive, non-transferable, revocable license to download, install, and run the official compiled binaries of the Software for personal, educational, or internal commercial use.
+
+2. CLOSED SOURCE AND INTELLECTUAL PROPERTY
+The source code of Mars remains closed and proprietary. All intellectual property rights in the Software, its interface, brand, visual identity, and documentation belong exclusively to Mars, except for the third-party components listed in Section 6.
+
+3. COMMERCIAL USE AND MANDATORY COMPANY NOTIFICATION
+- Companies, organizations, and legal entities may use the Software free of charge strictly for internal use by their teams.
+- Any company or organization using the Software in a corporate or commercial environment must notify Mars via the official repository (https://github.com/lszxpro/Get-Mars) or an official contact channel listed on the website (https://lszxpro.github.io/Get-Mars/).
+- Reselling, sublicensing, renting, leasing, bundling into paid products, or offering Mars (or hosted access to it) as a commercial/SaaS service to third parties is prohibited without prior written permission from Mars.
+
+4. REDISTRIBUTION AND MODIFICATION RESTRICTIONS
+- Official Mars installers and packages may only be distributed through the official channels (https://github.com/lszxpro/Get-Mars and https://lszxpro.github.io/Get-Mars/).
+- Redistributing modified binaries, repackaging, rebranding, removing copyright or license notices, or distributing unauthorized copies of the Software is prohibited.
+- Reverse engineering, decompiling, or disassembling the proprietary Mars binaries is prohibited, except to the extent expressly permitted by mandatory applicable law.
+
+5. API KEYS (BYOK) AND USER RESPONSIBILITY
+Mars operates on a Bring Your Own Key (BYOK) model and does not provide or store API keys on Mars-owned servers. The User is solely responsible for their API keys, provider billing, compliance with third-party provider terms, and reviewing actions or commands executed by AI agents on their files and systems.
+
+6. THIRD-PARTY COMPONENTS AND INDEPENDENCE
+The Software bundles third-party open-source components that remain governed by their original licenses:
+- OpenCode 1.19.6 — MIT License (see licenses/OpenCode-LICENSE.txt)
+- Lobe Icons — MIT License (see licenses/Lobe-Icons-LICENSE.txt)
+
+Mars is an independent project, unaffiliated with Anomalyco and not maintained by the OpenCode team or its owner. Nothing in this License restricts the rights granted under the MIT licenses of those third-party components with respect to their own code or assets.
+
+7. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL MARS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, LOSS OF DATA, LOSS OF PROFITS, OR BUSINESS INTERRUPTION ARISING OUT OF THE USE OR INABILITY TO USE THE SOFTWARE.
+
+8. TERMINATION AND UPDATES
+This License terminates automatically if the User breaches any of its terms. Mars may update the terms of this License for future versions of the Software.
