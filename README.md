@@ -42,6 +42,12 @@ Todas as versões ficam disponíveis em [Releases](https://github.com/lszxpro/Ge
 - Na versão portátil (`Mars-Windows-x64.zip`), mantenha a pasta `.tools` junto do `Mars.exe`.
 
 ### Linux (x86_64)
+- **Instalador universal (qualquer distro — Ubuntu, Fedora, Arch, etc.):**
+  ```bash
+  curl -fsSL https://lszxpro.github.io/Get-Mars/install.sh | bash
+  # Ou sem a CLI:
+  MARS_NO_CLI=1 curl -fsSL https://lszxpro.github.io/Get-Mars/install.sh | bash
+  ```
 - **Debian / Ubuntu (`.deb`):**
   ```bash
   sudo apt install ./Mars-linux-amd64.deb
