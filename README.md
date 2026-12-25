@@ -10,16 +10,17 @@ Cliente desktop e CLI BYOK (*Bring Your Own Key*) em Rust + Slint para programar
 
 ![Mars — Área de trabalho](assets/mars.png)
 
-## Downloads (v0.1.0)
+## Downloads (v0.2.0)
 
 | Plataforma | Arquivo | Formato |
 | --- | --- | --- |
-| **Windows 10/11 (x64)** | [Mars-Setup-x64.exe](https://github.com/lszxpro/Get-Mars/releases/download/v0.1.0/Mars-Setup-x64.exe) | Instalador (GUI + CLI opcional) |
-| **Windows 10/11 (x64)** | [Mars-Windows-x64.zip](https://github.com/lszxpro/Get-Mars/releases/download/v0.1.0/Mars-Windows-x64.zip) | Portátil |
-| **Linux Debian / Ubuntu (x64)** | [Mars-linux-amd64.deb](https://github.com/lszxpro/Get-Mars/releases/download/v0.1.0/Mars-linux-amd64.deb) | Pacote `.deb` (GUI + CLI opcional) |
-| **Linux Universal (x64)** | [Mars-linux-x86_64.AppImage](https://github.com/lszxpro/Get-Mars/releases/download/v0.1.0/Mars-linux-x86_64.AppImage) | AppImage portátil |
-| **Linux Portátil (x64)** | [Mars-linux-x86_64.tar.gz](https://github.com/lszxpro/Get-Mars/releases/download/v0.1.0/Mars-linux-x86_64.tar.gz) | Arquivo `.tar.gz` |
-| **Integridade** | [SHA256SUMS.txt](https://github.com/lszxpro/Get-Mars/releases/download/v0.1.0/SHA256SUMS.txt) | Checksums SHA-256 |
+| **Windows 10/11 (x64)** | [Mars-Setup-x64.exe](https://github.com/lszxpro/Get-Mars/releases/download/v0.2.0/Mars-Setup-x64.exe) | Instalador (GUI + CLI opcional) |
+| **Windows 10/11 (x64)** | [Mars-Windows-x64.zip](https://github.com/lszxpro/Get-Mars/releases/download/v0.2.0/Mars-Windows-x64.zip) | Portátil |
+| **Linux Debian / Ubuntu (x64)** | [Mars-linux-amd64.deb](https://github.com/lszxpro/Get-Mars/releases/download/v0.2.0/Mars-linux-amd64.deb) | Pacote `.deb` (GUI + CLI opcional) |
+| **Linux Universal (x64)** | [Mars-linux-x86_64.AppImage](https://github.com/lszxpro/Get-Mars/releases/download/v0.2.0/Mars-linux-x86_64.AppImage) | AppImage portátil |
+| **Linux Portátil (x64)** | [Mars-linux-x86_64.tar.gz](https://github.com/lszxpro/Get-Mars/releases/download/v0.2.0/Mars-linux-x86_64.tar.gz) | Arquivo `.tar.gz` |
+| **Android Companion** | [MarsCompanion-debug.apk](https://github.com/lszxpro/Get-Mars/releases/download/v0.2.0/MarsCompanion-debug.apk) | APK Android |
+| **Integridade** | [SHA256SUMS.txt](https://github.com/lszxpro/Get-Mars/releases/download/v0.2.0/SHA256SUMS.txt) | Checksums SHA-256 |
 
 Todas as versões ficam disponíveis em [Releases](https://github.com/lszxpro/Get-Mars/releases).
 
@@ -59,6 +60,9 @@ Todas as versões ficam disponíveis em [Releases](https://github.com/lszxpro/Ge
   chmod +x Mars-linux-x86_64.AppImage
   ./Mars-linux-x86_64.AppImage
   ```
+
+### Android Companion (`.apk`)
+- Baixe `MarsCompanion-debug.apk`, permita a instalação de fontes desconhecidas no Android e pareie com o Mars no PC pela rede local via QR Code.
 
 ## Privacidade e dados locais
 
